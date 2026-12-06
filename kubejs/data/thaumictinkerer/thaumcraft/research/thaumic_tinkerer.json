@@ -1,0 +1,4417 @@
+{
+  "categories": [
+    {
+      "key": "TT_CATEGORY",
+      "icon": "thaumictinkerer:textures/misc/r_enchanting.png",
+      "background": "thaumcraft:textures/gui/gui_researchback.png"
+    }
+  ],
+  "entries": [
+    {
+      "key": "DARK_QUARTZ",
+      "category": "TT_CATEGORY",
+      "aspects": {},
+      "display_column": -2,
+      "display_row": 2,
+      "complexity": 1,
+      "flags": [
+        "AUTO_UNLOCK",
+        "STUB",
+        "ROUND"
+      ],
+      "parents": [],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.DARK_QUARTZ.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "DarkQuartz",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [
+            "thaumictinkerer:smokey_quartz_from_coal",
+            "thaumictinkerer:smokey_quartz_from_charcoal"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "DarkQuartzBlock",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:smokey_quartz_block"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "DarkQuartzSlab",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:smokey_quartz_slab"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "DarkQuartzPillar",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:smokey_quartz_pillar"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "DarkQuartzChiseled",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:chiseled_smokey_quartz"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "DarkQuartzStairs",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:smokey_quartz_stairs"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:smokey_quartz"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "SPELL_CLOTH",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "praecantatio": 2,
+        "pannus": 1
+      },
+      "display_column": 3,
+      "display_row": 2,
+      "complexity": 2,
+      "flags": [],
+      "parents": [],
+      "hidden_parents": [
+        "ENCHFABRIC"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.SPELL_CLOTH.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "CRUCIBLE_CRAFTING",
+          "value": "SPELL_CLOTH",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:spell_cloth_crucible"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:spell_cloth"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "SHARE_TOME",
+      "category": "TT_CATEGORY",
+      "aspects": {},
+      "display_column": 0,
+      "display_row": -1,
+      "complexity": 0,
+      "flags": [
+        "AUTO_UNLOCK",
+        "STUB",
+        "ROUND"
+      ],
+      "parents": [],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.SHARE_TOME.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "SHARE_TOME",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:tome_of_knowledge_sharing"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:tome_of_knowledge_sharing"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "INFUSED_INKWELL",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "vacuos": 2,
+        "tenebrae": 1,
+        "cognitio": 1
+      },
+      "display_column": 0,
+      "display_row": -2,
+      "complexity": 2,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [],
+      "hidden_parents": [
+        "INFUSION"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.INFUSED_INKWELL.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "INFUSED_INKWELL",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:infused_inkwell_infusion"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "INFUSED_INKWELL0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:infused_inkwell_refill"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:infused_inkwell"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "XP_TALISMAN",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "lucrum": 1,
+        "praecantatio": 1,
+        "humanus": 1
+      },
+      "display_column": 4,
+      "display_row": -1,
+      "complexity": 2,
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "JARBRAIN",
+        "SPELL_CLOTH"
+      ],
+      "hidden_parents": [
+        "INFUSION"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.XP_TALISMAN.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "XP_TALISMAN",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:talisman_of_withhold_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:talisman_of_withhold",
+          "components": {
+            "thaumictinkerer:withhold_enabled": true
+          }
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "CLEANSING_TALISMAN",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "sano": 2,
+        "ordo": 1,
+        "venenum": 1
+      },
+      "display_column": -3,
+      "display_row": 3,
+      "complexity": 5,
+      "flags": [
+        "SECONDARY"
+      ],
+      "parents": [
+        "DARK_QUARTZ"
+      ],
+      "hidden_parents": [
+        "INFUSION"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.CLEANSING_TALISMAN.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "CLEANSING_TALISMAN",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:talisman_of_remedium_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:talisman_of_remedium"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "BLOOD_SWORD",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "fames": 2,
+        "telum": 1,
+        "corpus": 1,
+        "spiritus": 1
+      },
+      "display_column": -4,
+      "display_row": 6,
+      "complexity": 3,
+      "flags": [
+        "SECONDARY"
+      ],
+      "parents": [
+        "CLEANSING_TALISMAN"
+      ],
+      "hidden_parents": [
+        "INFUSION"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 1,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.BLOOD_SWORD.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "BLOOD_SWORD",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:cursed_spirit_blade_infusion"
+          ]
+        },
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.BLOOD_SWORD.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:cursed_spirit_blade"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "SUMMON",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "telum": 1,
+        "bestia": 3,
+        "praecantatio": 3
+      },
+      "display_column": -5,
+      "display_row": 8,
+      "complexity": 3,
+      "flags": [
+        "HIDDEN"
+      ],
+      "parents": [
+        "BLOOD_SWORD"
+      ],
+      "hidden_parents": [
+        "INFUSION"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 3,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.SUMMON.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "SUMMON0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:necromancy_tablet"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "SUMMON1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:soul_aspect_condensing"
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "SUMMON",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [
+            "thaumictinkerer:soul_aspect_aqua_infusion",
+            "thaumictinkerer:soul_aspect_humanus_infusion",
+            "thaumictinkerer:soul_aspect_aer_infusion",
+            "thaumictinkerer:soul_aspect_volatus_infusion",
+            "thaumictinkerer:soul_aspect_ignis_infusion",
+            "thaumictinkerer:soul_aspect_praecantatio_infusion",
+            "thaumictinkerer:soul_aspect_exanimis_infusion",
+            "thaumictinkerer:soul_aspect_corpus_infusion",
+            "thaumictinkerer:soul_aspect_bestia_infusion",
+            "thaumictinkerer:soul_aspect_venenum_infusion",
+            "thaumictinkerer:soul_aspect_terra_infusion",
+            "thaumictinkerer:soul_aspect_alienis_infusion",
+            "thaumictinkerer:soul_aspect_iter_infusion",
+            "thaumictinkerer:soul_aspect_metallum_infusion",
+            "thaumictinkerer:soul_aspect_limus_infusion",
+            "thaumictinkerer:soul_aspect_pannus_infusion",
+            "thaumictinkerer:soul_aspect_messis_infusion"
+          ]
+        },
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.SUMMON.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:necromancy_tablet"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "GASEOUS_LIGHT",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "lux": 2,
+        "aer": 1
+      },
+      "display_column": 0,
+      "display_row": -3,
+      "complexity": 1,
+      "flags": [],
+      "parents": [
+        "NITOR"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.GASEOUS_LIGHT.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "CRUCIBLE_CRAFTING",
+          "value": "GASEOUS_LIGHT",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:gaseous_illuminae"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:gaseous_illuminae"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "GASEOUS_SHADOW",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "tenebrae": 2,
+        "aer": 1,
+        "motus": 4
+      },
+      "display_column": -1,
+      "display_row": -5,
+      "complexity": 2,
+      "flags": [
+        "SECONDARY"
+      ],
+      "parents": [
+        "GASEOUS_LIGHT"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.GASEOUS_SHADOW.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "CRUCIBLE_CRAFTING",
+          "value": "GASEOUS_SHADOW",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:gaseous_tenebrae"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:gaseous_tenebrae"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "GAS_REMOVER",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "tenebrae": 2,
+        "lux": 2
+      },
+      "display_column": -2,
+      "display_row": -7,
+      "complexity": 0,
+      "flags": [
+        "ROUND"
+      ],
+      "parents": [
+        "GASEOUS_SHADOW"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.GAS_REMOVER.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "GAS_REMOVER",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:fume_dissipator"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:fume_dissipator"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "PLATFORM",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "sensus": 2,
+        "arbor": 1,
+        "motus": 1
+      },
+      "display_column": -2,
+      "display_row": 6,
+      "complexity": 3,
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "CLEANSING_TALISMAN"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.PLATFORM.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "PLATFORM",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:ethereal_platform"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:ethereal_platform"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "BRIGHT_NITOR",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "lux": 2,
+        "ignis": 1,
+        "potentia": 1,
+        "aer": 1
+      },
+      "display_column": 1,
+      "display_row": -5,
+      "complexity": 2,
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "GASEOUS_LIGHT"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.BRIGHT_NITOR.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "CRUCIBLE_CRAFTING",
+          "value": "BRIGHT_NITOR",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:hyperenergetic_nitor"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:hyperenergetic_nitor"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "FIRE_AER",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "ignis": 5,
+        "aer": 5
+      },
+      "display_column": 3,
+      "display_row": -7,
+      "complexity": 2,
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "BRIGHT_NITOR"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.FIRE_AER.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "CRUCIBLE_CRAFTING",
+          "value": "FIRE_AER",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:fire_aer"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:fire_aer"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "FIRE_IGNIS",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "ignis": 10
+      },
+      "display_column": 4,
+      "display_row": -4,
+      "complexity": 2,
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "BRIGHT_NITOR"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.FIRE_IGNIS.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "CRUCIBLE_CRAFTING",
+          "value": "FIRE_IGNIS",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:fire_ignis"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:fire_ignis"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "FIRE_TERRA",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "ignis": 5,
+        "terra": 5
+      },
+      "display_column": 4,
+      "display_row": -6,
+      "complexity": 2,
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "BRIGHT_NITOR"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.FIRE_TERRA.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "CRUCIBLE_CRAFTING",
+          "value": "FIRE_TERRA",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:fire_terra"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:fire_terra"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "FIRE_AQUA",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "ignis": 5,
+        "aqua": 5
+      },
+      "display_column": 2,
+      "display_row": -2,
+      "complexity": 2,
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "BRIGHT_NITOR"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.FIRE_AQUA.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "CRUCIBLE_CRAFTING",
+          "value": "FIRE_AQUA",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:fire_aqua"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:fire_aqua"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "FIRE_ORDO",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "ignis": 5,
+        "ordo": 5
+      },
+      "display_column": 3,
+      "display_row": -3,
+      "complexity": 2,
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "BRIGHT_NITOR"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.FIRE_ORDO.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "CRUCIBLE_CRAFTING",
+          "value": "FIRE_ORDO",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:fire_ordo"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:fire_ordo"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "FIRE_PERDITIO",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "ignis": 5,
+        "perditio": 5
+      },
+      "display_column": 2,
+      "display_row": -8,
+      "complexity": 3,
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "BRIGHT_NITOR"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.FIRE_PERDITIO.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "CRUCIBLE_CRAFTING",
+          "value": "FIRE_PERDITIO",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:fire_perditio"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:fire_perditio"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "INFUSED_POTIONS",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "aqua": 5,
+        "perditio": 5
+      },
+      "display_column": 7,
+      "display_row": -5,
+      "complexity": 2,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "FIRE_PERDITIO",
+        "FIRE_ORDO",
+        "FIRE_IGNIS",
+        "FIRE_TERRA",
+        "FIRE_AER",
+        "FIRE_AQUA"
+      ],
+      "hidden_parents": [
+        "INFUSION"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.INFUSED_POTIONS.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.INFUSED_POTIONS.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.INFUSED_POTIONS.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.INFUSED_POTIONS.3.section",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.INFUSED_POTIONS.5",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "INFUSED_POTIONS",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [
+            "thaumictinkerer:infused_seeds_aer_infusion",
+            "thaumictinkerer:infused_seeds_ignis_infusion",
+            "thaumictinkerer:infused_seeds_terra_infusion",
+            "thaumictinkerer:infused_seeds_aqua_infusion",
+            "thaumictinkerer:infused_seeds_ordo_infusion",
+            "thaumictinkerer:infused_seeds_perditio_infusion"
+          ]
+        },
+        {
+          "type": "CRUCIBLE_CRAFTING",
+          "value": "INFUSED_POTIONSPOT0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:infused_potion_aer"
+          ]
+        },
+        {
+          "type": "CRUCIBLE_CRAFTING",
+          "value": "INFUSED_POTIONSPOT1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:infused_potion_ignis"
+          ]
+        },
+        {
+          "type": "CRUCIBLE_CRAFTING",
+          "value": "INFUSED_POTIONSPOT2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:infused_potion_terra"
+          ]
+        },
+        {
+          "type": "CRUCIBLE_CRAFTING",
+          "value": "INFUSED_POTIONSPOT3",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:infused_potion_aqua"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:infused_seeds",
+          "components": {
+            "thaumictinkerer:infused_crop": {
+              "aspect": "ignis",
+              "tendencies": []
+            }
+          }
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "FUNNEL",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "instrumentum": 1,
+        "iter": 2
+      },
+      "display_column": 0,
+      "display_row": -7,
+      "complexity": 1,
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "BRIGHT_NITOR"
+      ],
+      "hidden_parents": [
+        "DISTILESSENTIA"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.FUNNEL.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "FUNNEL",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:essentia_funnel"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:essentia_funnel"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "REPAIRER",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "instrumentum": 2,
+        "fabrico": 1,
+        "ordo": 1,
+        "praecantatio": 1
+      },
+      "display_column": -1,
+      "display_row": -9,
+      "complexity": 3,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "FUNNEL"
+      ],
+      "hidden_parents": [
+        "INFUSION",
+        "THAUMIUM",
+        "ENCHFABRIC"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.REPAIRER.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "REPAIRER",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:thaumic_restorer"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:thaumic_restorer"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "ENCHANTER",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "praecantatio": 2,
+        "auram": 1,
+        "alienis": 1,
+        "tenebrae": 1,
+        "cognitio": 1
+      },
+      "display_column": 5,
+      "display_row": 4,
+      "complexity": 5,
+      "flags": [],
+      "parents": [
+        "SPELL_CLOTH"
+      ],
+      "hidden_parents": [
+        "INFUSION"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.ENCHANTER.rules",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.ENCHANTER.operation",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "ENCHANTER",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:osmotic_enchanter"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:osmotic_enchanter"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "TTENCH_ASCENT_BOOST",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "aer": 1,
+        "motus": 1,
+        "praecantatio": 2
+      },
+      "display_column": 6,
+      "display_row": 2,
+      "complexity": 2,
+      "flags": [
+        "SECONDARY"
+      ],
+      "parents": [
+        "ENCHANTER"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.TTENCH_ASCENT_BOOST.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ],
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumictinkerer:textures/enchantment/ascent_boost.png"
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "TTENCH_SLOW_FALL",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "aer": 1,
+        "motus": 1,
+        "praecantatio": 2
+      },
+      "display_column": 7,
+      "display_row": 3,
+      "complexity": 2,
+      "flags": [
+        "SECONDARY"
+      ],
+      "parents": [
+        "ENCHANTER"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.TTENCH_SLOW_FALL.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ],
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumictinkerer:textures/enchantment/slow_fall.png"
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "TTENCH_AUTO_SMELT",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "ignis": 1,
+        "perditio": 1,
+        "praecantatio": 2
+      },
+      "display_column": 7,
+      "display_row": 5,
+      "complexity": 2,
+      "flags": [
+        "SECONDARY"
+      ],
+      "parents": [
+        "ENCHANTER"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.TTENCH_AUTO_SMELT.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ],
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumictinkerer:textures/enchantment/flaming_touch.png"
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "TTENCH_DESINTEGRATE",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "perditio": 1,
+        "vacuos": 1,
+        "praecantatio": 2
+      },
+      "display_column": 6,
+      "display_row": 6,
+      "complexity": 2,
+      "flags": [
+        "SECONDARY"
+      ],
+      "parents": [
+        "ENCHANTER"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.TTENCH_DESINTEGRATE.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ],
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumictinkerer:textures/enchantment/disintegrate.png"
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "TTENCH_QUICK_DRAW",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "sensus": 1,
+        "telum": 1,
+        "praecantatio": 2
+      },
+      "display_column": 4,
+      "display_row": 6,
+      "complexity": 2,
+      "flags": [
+        "SECONDARY"
+      ],
+      "parents": [
+        "ENCHANTER"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.TTENCH_QUICK_DRAW.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ],
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumictinkerer:textures/enchantment/quick_draw.png"
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "TTENCH_VAMPIRISM",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "fames": 1,
+        "telum": 1,
+        "praecantatio": 2
+      },
+      "display_column": 3,
+      "display_row": 5,
+      "complexity": 2,
+      "flags": [
+        "SECONDARY"
+      ],
+      "parents": [
+        "ENCHANTER"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.TTENCH_VAMPIRISM.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ],
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumictinkerer:textures/enchantment/vampirism.png"
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "TTENCH_FOCUSED",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "ordo": 1,
+        "telum": 1,
+        "praecantatio": 2
+      },
+      "display_column": 2,
+      "display_row": 7,
+      "complexity": 2,
+      "flags": [
+        "SECONDARY"
+      ],
+      "parents": [
+        "TTENCH_VAMPIRISM"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.TTENCH_FOCUSED.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ],
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumictinkerer:textures/enchantment/focused_strikes.png"
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "TTENCH_DISPERSED",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "perditio": 1,
+        "telum": 1,
+        "praecantatio": 2
+      },
+      "display_column": 1,
+      "display_row": 6,
+      "complexity": 2,
+      "flags": [
+        "SECONDARY"
+      ],
+      "parents": [
+        "TTENCH_VAMPIRISM"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.TTENCH_DISPERSED.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ],
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumictinkerer:textures/enchantment/dispersed_strikes.png"
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "TTENCH_FINAL",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "perditio": 3,
+        "ordo": 3,
+        "telum": 3,
+        "praecantatio": 2
+      },
+      "display_column": 0,
+      "display_row": 8,
+      "complexity": 2,
+      "flags": [
+        "SECONDARY"
+      ],
+      "parents": [
+        "TTENCH_FOCUSED",
+        "TTENCH_DISPERSED"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.TTENCH_FINAL.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ],
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumictinkerer:textures/enchantment/final_strike.png"
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "TTENCH_POUNCE",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "aer": 3,
+        "ordo": 3,
+        "tutamen": 3,
+        "praecantatio": 2
+      },
+      "display_column": 7,
+      "display_row": 0,
+      "complexity": 2,
+      "flags": [
+        "SECONDARY"
+      ],
+      "parents": [
+        "TTENCH_ASCENT_BOOST"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.TTENCH_POUNCE.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ],
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumictinkerer:textures/enchantment/pounce.png"
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "TTENCH_SHATTER",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "terra": 3,
+        "perditio": 3,
+        "instrumentum": 1,
+        "praecantatio": 2
+      },
+      "display_column": 5,
+      "display_row": 8,
+      "complexity": 2,
+      "flags": [
+        "SECONDARY"
+      ],
+      "parents": [
+        "TTENCH_DESINTEGRATE"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.TTENCH_SHATTER.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ],
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumictinkerer:textures/enchantment/shatter.png"
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "TTENCH_SHOCKWAVE",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "aer": 3,
+        "perditio": 3,
+        "tutamen": 1,
+        "praecantatio": 2
+      },
+      "display_column": 9,
+      "display_row": 2,
+      "complexity": 2,
+      "flags": [
+        "SECONDARY"
+      ],
+      "parents": [
+        "TTENCH_SLOW_FALL"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.TTENCH_SHOCKWAVE.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ],
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumictinkerer:textures/enchantment/shockwave.png"
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "TTENCH_TUNNEL",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "terra": 3,
+        "ordo": 3,
+        "instrumentum": 1,
+        "praecantatio": 2
+      },
+      "display_column": 9,
+      "display_row": 6,
+      "complexity": 2,
+      "flags": [
+        "SECONDARY"
+      ],
+      "parents": [
+        "TTENCH_AUTO_SMELT"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.TTENCH_TUNNEL.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ],
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumictinkerer:textures/enchantment/tunnel.png"
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "INTERFACE",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "perditio": 4,
+        "ordo": 4
+      },
+      "display_column": -4,
+      "display_row": 2,
+      "complexity": 1,
+      "flags": [],
+      "parents": [
+        "DARK_QUARTZ"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.INTERFACE.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "INTERFACE",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:transvector_interface"
+          ]
+        },
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.INTERFACE.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "INTERFACE1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:transvector_binder"
+          ]
+        },
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.INTERFACE.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:transvector_interface"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "TTENCH_VALIANCE",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "telum": 3,
+        "sano": 3,
+        "praecantatio": 2
+      },
+      "display_column": 1,
+      "display_row": 4,
+      "complexity": 2,
+      "flags": [
+        "SECONDARY"
+      ],
+      "parents": [
+        "TTENCH_VAMPIRISM"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.TTENCH_VALIANCE.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ],
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumictinkerer:textures/enchantment/valiance.png"
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "REVEALING_HELM",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "auram": 2,
+        "tutamen": 1
+      },
+      "display_column": 0,
+      "display_row": 0,
+      "complexity": 1,
+      "flags": [],
+      "parents": [
+        "GOGGLES"
+      ],
+      "hidden_parents": [
+        "THAUMIUM"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.REVEALING_HELM.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "REVEALING_HELM",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:helmet_of_revealing"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:helmet_of_revealing"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "DIMENSION_SHARDS",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {},
+      "display_column": 7,
+      "display_row": 8,
+      "complexity": 0,
+      "flags": [
+        "CONCEALED",
+        "STUB",
+        "AUTO_UNLOCK",
+        "ROUND"
+      ],
+      "parents": [],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.DIMENSION_SHARDS.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:ender_shard"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    },
+    {
+      "key": "ICHOR",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "humanus": 1,
+        "lux": 2,
+        "spiritus": 1,
+        "vitium": 1
+      },
+      "display_column": 9,
+      "display_row": 8,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED",
+        "HIDDEN"
+      ],
+      "parents": [],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 5,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.ICHOR.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "ICHOR",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:ichor_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:ichor"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ],
+      "prerequisite_selectors": [
+        {
+          "categories": [
+            "TT_CATEGORY",
+            "BASICS",
+            "GOLEMANCY",
+            "ARTIFICE",
+            "ALCHEMY",
+            "THAUMATURGY"
+          ],
+          "exclude_flags": [
+            "LOST",
+            "VIRTUAL"
+          ],
+          "exclude_keys": [
+            "DIMENSION_SHARDS",
+            "ICHOR",
+            "ICHOR_CLOTH",
+            "ICHORIUM",
+            "CAP_ICHOR",
+            "ROD_ICHORCLOTH",
+            "ICHORCLOTH_ARMOR",
+            "ICHORCLOTH_HELM_GEM",
+            "ICHORCLOTH_CHEST_GEM",
+            "ICHORCLOTH_LEGS_GEM",
+            "ICHORCLOTH_BOOTS_GEM",
+            "CAT_AMULET",
+            "ICHOR_TOOLS",
+            "ICHOR_PICK_GEM",
+            "ICHOR_SHOVEL_GEM",
+            "ICHOR_AXE_GEM",
+            "ICHOR_SWORD_GEM",
+            "ICHOR_POUCH",
+            "BLOCK_TALISMAN",
+            "PLACEMENT_MIRROR",
+            "FOCUS_SHADOWBEAM",
+            "FOCUS_XP_DRAIN",
+            "PROTOCLAY",
+            "WARP_GATE",
+            "FOCUS_RECALL"
+          ],
+          "exclude_key_prefixes": [
+            "MINILITH"
+          ],
+          "exclusion_groups": [
+            "thaumictinkerer:ichor_prerequisite_blacklist"
+          ],
+          "exclude_scan_triggered": true,
+          "exclude_root_entries": true
+        }
+      ]
+    },
+    {
+      "key": "ICHOR_CLOTH",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "pannus": 2,
+        "lux": 1,
+        "fabrico": 1,
+        "sensus": 1
+      },
+      "display_column": 11,
+      "display_row": 7,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "ICHOR"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.ICHOR_CLOTH.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "ICHOR_CLOTH",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:ichorcloth"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:ichorcloth"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    },
+    {
+      "key": "ICHORCLOTH_ARMOR",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "tutamen": 2,
+        "pannus": 1,
+        "lux": 1,
+        "fabrico": 1
+      },
+      "display_column": 17,
+      "display_row": 5,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED",
+        "HIDDEN"
+      ],
+      "parents": [
+        "ICHOR_CLOTH"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 4,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.ICHORCLOTH_ARMOR.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "ICHORCLOTH_HELM",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:ichorcloth_cowl"
+          ]
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "ICHORCLOTH_CHEST",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:ichorcloth_robe"
+          ]
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "ICHORCLOTH_LEGS",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:ichorcloth_leggings"
+          ]
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "ICHORCLOTH_BOOTS",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:ichorcloth_boots"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:ichorcloth_cowl"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    },
+    {
+      "key": "ICHORIUM",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "metallum": 2,
+        "lux": 1,
+        "fabrico": 1,
+        "instrumentum": 1
+      },
+      "display_column": 11,
+      "display_row": 9,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "ICHOR"
+      ],
+      "hidden_parents": [
+        "ICHOR_CLOTH"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.ICHORIUM.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "ICHORIUM",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:ichorium"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:ichorium"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    },
+    {
+      "key": "CAP_ICHOR",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "instrumentum": 2,
+        "metallum": 1,
+        "lux": 1,
+        "praecantatio": 1
+      },
+      "display_column": 11,
+      "display_row": 11,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED",
+        "HIDDEN"
+      ],
+      "parents": [
+        "ICHORIUM"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 2,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.CAP_ICHOR.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "ttresearch.page.CAP_ICHOR.0",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumcraft:wand_cap_cost_modifier",
+                  "value": "ichor",
+                  "scale": -100,
+                  "offset": 100
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "CAP_ICHOR",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:ichorium_wand_cap"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:ichorium_wand_cap"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    },
+    {
+      "key": "ROD_ICHORCLOTH",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "instrumentum": 2,
+        "pannus": 1,
+        "lux": 1,
+        "praecantatio": 1
+      },
+      "display_column": 14,
+      "display_row": 2,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "ICHOR_CLOTH"
+      ],
+      "hidden_parents": [
+        "CAP_ICHOR"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 1,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.ROD_ICHORCLOTH.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "ttresearch.page.ROD_ICHORCLOTH.0",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumcraft:wand_rod_capacity",
+                  "value": "ichorcloth"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "ROD_ICHORCLOTH",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:ichorcloth_wand_rod_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:ichorcloth_wand_rod"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    },
+    {
+      "key": "ICHOR_TOOLS",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "instrumentum": 2,
+        "telum": 1,
+        "metallum": 1,
+        "fabrico": 1
+      },
+      "display_column": 13,
+      "display_row": 12,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED",
+        "HIDDEN"
+      ],
+      "parents": [
+        "ICHORIUM"
+      ],
+      "hidden_parents": [
+        "ROD_ICHORCLOTH"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 2,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.ICHOR_TOOLS.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "ICHOR_PICK",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:ichorium_pickaxe"
+          ]
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "ICHOR_SHOVEL",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:ichorium_shovel"
+          ]
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "ICHOR_AXE",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:ichorium_axe"
+          ]
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "ICHOR_SWORD",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:ichorium_sword"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:ichorium_pickaxe"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    },
+    {
+      "key": "ICHOR_SWORD_GEM",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "aer": 2,
+        "telum": 1,
+        "spiritus": 1,
+        "fames": 1
+      },
+      "display_column": 16,
+      "display_row": 12,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "ICHOR_TOOLS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.ICHOR_SWORD_GEM.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "ICHOR_SWORD_GEM",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:awakened_ichorium_sword_infusion"
+          ]
+        },
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.ICHOR_SWORD_GEM.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:awakened_ichorium_sword"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    },
+    {
+      "key": "ICHOR_SHOVEL_GEM",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "terra": 3,
+        "instrumentum": 1,
+        "perfodio": 1
+      },
+      "display_column": 15,
+      "display_row": 15,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "ICHOR_TOOLS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.ICHOR_SHOVEL_GEM.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "ICHOR_SHOVEL_GEM",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:awakened_ichorium_shovel_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:awakened_ichorium_shovel"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    },
+    {
+      "key": "ICHOR_AXE_GEM",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "aqua": 2,
+        "instrumentum": 1,
+        "arbor": 1,
+        "messis": 1
+      },
+      "display_column": 16,
+      "display_row": 14,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "ICHOR_TOOLS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.ICHOR_AXE_GEM.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "ICHOR_AXE_GEM",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:awakened_ichorium_axe_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:awakened_ichorium_axe"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    },
+    {
+      "key": "ICHOR_PICK_GEM",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "ignis": 2,
+        "instrumentum": 1,
+        "perfodio": 1,
+        "terra": 1
+      },
+      "display_column": 13,
+      "display_row": 15,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "ICHOR_TOOLS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.ICHOR_PICK_GEM.usage",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "ICHOR_PICK_GEM",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:awakened_ichorium_pickaxe_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:awakened_ichorium_pickaxe"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    },
+    {
+      "key": "PROTOCLAY",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "instrumentum": 2,
+        "perfodio": 1,
+        "humanus": 1,
+        "machina": 1
+      },
+      "display_column": 12,
+      "display_row": 17,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "ICHOR_PICK_GEM"
+      ],
+      "hidden_parents": [
+        "ICHOR_SHOVEL_GEM"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.PROTOCLAY.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "PROTOCLAY",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:protoclay_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:protoclay"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    },
+    {
+      "key": "ICHOR_POUCH",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "vacuos": 2,
+        "pannus": 1,
+        "alienis": 1,
+        "humanus": 1
+      },
+      "display_column": 13,
+      "display_row": 6,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "ICHOR_CLOTH"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.ICHOR_POUCH.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "ICHOR_POUCH",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:ichor_pouch_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:ichor_pouch"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    },
+    {
+      "key": "CAT_AMULET",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "cognitio": 2,
+        "ordo": 1,
+        "tenebrae": 1,
+        "mortuus": 1
+      },
+      "display_column": 13,
+      "display_row": 10,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "ICHORIUM"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.CAT_AMULET.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "CAT_AMULET",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:feline_amulet_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:feline_amulet"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    },
+    {
+      "key": "ICHORCLOTH_HELM_GEM",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "aqua": 2,
+        "sano": 1,
+        "fames": 1,
+        "auram": 1
+      },
+      "display_column": 18,
+      "display_row": 3,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "ICHORCLOTH_ARMOR"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.ICHORCLOTH_HELM_GEM.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "ttresearch.page.ICHORCLOTH_HELM_GEM.0",
+              "arguments": [
+                {
+                  "source": "thaumcraft:keybind",
+                  "value": "key.thaumictinkerer.toggle_awakened_armor"
+                }
+              ],
+              "join": "NONE"
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "ICHORCLOTH_HELM_GEM",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:awakened_ichorcloth_cowl_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:awakened_ichorcloth_cowl"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    },
+    {
+      "key": "ICHORCLOTH_BOOTS_GEM",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "terra": 2,
+        "iter": 1,
+        "perfodio": 1,
+        "herba": 1
+      },
+      "display_column": 15,
+      "display_row": 10,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "ICHORCLOTH_ARMOR"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.ICHORCLOTH_BOOTS_GEM.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "ttresearch.page.ICHORCLOTH_BOOTS_GEM.0",
+              "arguments": [
+                {
+                  "source": "thaumcraft:keybind",
+                  "value": "key.thaumictinkerer.toggle_awakened_armor"
+                }
+              ],
+              "join": "NONE"
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "ICHORCLOTH_BOOTS_GEM",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:awakened_ichorcloth_boots_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:awakened_ichorcloth_boots"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    },
+    {
+      "key": "BLOCK_TALISMAN",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "vacuos": 2,
+        "tenebrae": 1,
+        "alienis": 1,
+        "praecantatio": 1
+      },
+      "display_column": 14,
+      "display_row": 17,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "ICHOR_PICK_GEM",
+        "ICHOR_SHOVEL_GEM"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.BLOCK_TALISMAN.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "BLOCK_TALISMAN",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:black_hole_ring_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:black_hole_ring"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    },
+    {
+      "key": "PLACEMENT_MIRROR",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "fabrico": 2,
+        "vitreus": 1,
+        "alienis": 1,
+        "cognitio": 1
+      },
+      "display_column": 17,
+      "display_row": 16,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "BLOCK_TALISMAN"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.PLACEMENT_MIRROR.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "PLACEMENT_MIRROR",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:worldshapers_looking_glass_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:worldshapers_looking_glass"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    },
+    {
+      "key": "FOCUS_SMELT",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "ignis": 2,
+        "potentia": 1,
+        "praecantatio": 1
+      },
+      "display_column": -2,
+      "display_row": -2,
+      "complexity": 2,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "FOCUSEXCAVATION"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.FOCUS_SMELT.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "FOCUS_SMELT",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:focus_smelt"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:focus_smelt"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "FOCUS_FLIGHT",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "motus": 1,
+        "praecantatio": 1,
+        "aer": 2
+      },
+      "display_column": -3,
+      "display_row": -4,
+      "complexity": 2,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "FOCUS_SMELT"
+      ],
+      "hidden_parents": [
+        "INFUSION"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.FOCUS_FLIGHT.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "FOCUS_FLIGHT",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:focus_flight_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:focus_flight"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "FOCUS_TELEKINESIS",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "alienis": 2,
+        "praecantatio": 1,
+        "motus": 1
+      },
+      "display_column": -4,
+      "display_row": -6,
+      "complexity": 2,
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "FOCUS_FLIGHT"
+      ],
+      "hidden_parents": [
+        "INFUSION"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.FOCUS_TELEKINESIS.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "FOCUS_TELEKINESIS",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:focus_telekinesis_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:focus_telekinesis"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "MAGNETS",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "machina": 2,
+        "motus": 1,
+        "sensus": 1
+      },
+      "display_column": -6,
+      "display_row": 3,
+      "complexity": 3,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "INTERFACE"
+      ],
+      "hidden_parents": [
+        "FOCUS_TELEKINESIS"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.MAGNETS.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.MAGNETS.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "MAGNET",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:kinetic_attractor"
+          ]
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "MOB_MAGNET",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:corporeal_attractor"
+          ]
+        },
+        {
+          "type": "CRUCIBLE_CRAFTING",
+          "value": "MAGNETS",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:soul_mould"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:kinetic_attractor"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "FOCUS_DEFLECT",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "motus": 2,
+        "aer": 1,
+        "ordo": 1,
+        "mortuus": 1
+      },
+      "display_column": -4,
+      "display_row": -3,
+      "complexity": 3,
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "FOCUS_SMELT"
+      ],
+      "hidden_parents": [
+        "INFUSION"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.FOCUS_DEFLECT.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "FOCUS_DEFLECT",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:focus_deflect_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:focus_deflect"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumcraft:server_config",
+          "option": "allow_mirrors"
+        }
+      ]
+    },
+    {
+      "key": "FOCUS_HEAL",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "sano": 2,
+        "spiritus": 1,
+        "praecantatio": 1
+      },
+      "display_column": -6,
+      "display_row": -4,
+      "complexity": 2,
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "FOCUS_DEFLECT"
+      ],
+      "hidden_parents": [
+        "INFUSION"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.FOCUS_HEAL.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "FOCUS_HEAL",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:focus_mending_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:focus_mending"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumcraft:server_config",
+          "option": "allow_mirrors"
+        }
+      ]
+    },
+    {
+      "key": "FOCUS_ENDER_CHEST",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "alienis": 2,
+        "vacuos": 1,
+        "praecantatio": 1
+      },
+      "display_column": -6,
+      "display_row": -2,
+      "complexity": 2,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "FOCUS_DEFLECT"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 1,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.FOCUS_ENDER_CHEST.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "FOCUS_ENDER_CHEST",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:focus_ender_rift"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:focus_ender_rift"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumcraft:server_config",
+          "option": "allow_mirrors"
+        }
+      ]
+    },
+    {
+      "key": "ICHORCLOTH_CHEST_GEM",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "aer": 2,
+        "motus": 1,
+        "volatus": 1,
+        "alienis": 1
+      },
+      "display_column": 17,
+      "display_row": 7,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "ICHORCLOTH_ARMOR"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.ICHORCLOTH_CHEST_GEM.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "ttresearch.page.ICHORCLOTH_CHEST_GEM.0",
+              "arguments": [
+                {
+                  "source": "thaumcraft:keybind",
+                  "value": "key.thaumictinkerer.toggle_awakened_armor"
+                }
+              ],
+              "join": "NONE"
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "ICHORCLOTH_CHEST_GEM",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:awakened_ichorcloth_robe_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:awakened_ichorcloth_robe"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    },
+    {
+      "key": "ICHORCLOTH_LEGS_GEM",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "ignis": 2,
+        "sano": 1,
+        "lucrum": 1,
+        "potentia": 1
+      },
+      "display_column": 17,
+      "display_row": 9,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "ICHORCLOTH_ARMOR"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.ICHORCLOTH_LEGS_GEM.usage",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "ttresearch.page.ICHORCLOTH_LEGS_GEM.usage",
+              "arguments": [
+                {
+                  "source": "thaumcraft:keybind",
+                  "value": "key.thaumictinkerer.toggle_awakened_armor"
+                }
+              ],
+              "join": "NONE"
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "ICHORCLOTH_LEGS_GEM",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:awakened_ichorcloth_leggings_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:awakened_ichorcloth_leggings"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    },
+    {
+      "key": "WARP_GATE",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "iter": 2,
+        "alienis": 1,
+        "volatus": 1,
+        "machina": 1
+      },
+      "display_column": 19,
+      "display_row": 6,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "ICHORCLOTH_CHEST_GEM"
+      ],
+      "hidden_parents": [
+        "ICHORCLOTH_BOOTS_GEM"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.WARP_GATE.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "WARP_GATE",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:celestial_gateway_infusion"
+          ]
+        },
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.WARP_GATE.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "WARP_GATE",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:celestial_pearl_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:celestial_gateway"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    },
+    {
+      "key": "ANIMATION_TABLET",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "machina": 2,
+        "metallum": 1,
+        "motus": 1,
+        "potentia": 1
+      },
+      "display_column": -8,
+      "display_row": 2,
+      "complexity": 4,
+      "flags": [],
+      "parents": [
+        "MAGNETS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 1,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.ANIMATION_TABLET.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "ANIMATION_TABLET",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:dynamism_tablet"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:dynamism_tablet"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "LEVITATOR_LOCOMOTIVE",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "motus": 2,
+        "ordo": 2
+      },
+      "display_column": -7,
+      "display_row": 5,
+      "complexity": 3,
+      "flags": [
+        "SECONDARY"
+      ],
+      "parents": [
+        "MAGNETS"
+      ],
+      "hidden_parents": [
+        "INFUSION"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.LEVITATOR_LOCOMOTIVE.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "LEVITATOR_LOCOMOTIVE",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:levitational_locomotive_infusion"
+          ]
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "LEVITATOR_RELAY",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:locomotive_relay"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:levitational_locomotive"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "REMOTE_PLACER",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "machina": 2,
+        "motus": 1,
+        "sensus": 1
+      },
+      "display_column": -6,
+      "display_row": 4,
+      "complexity": 3,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "ANIMATION_TABLET"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.REMOTE_PLACER.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.REMOTE_PLACER.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "REMOTE_PLACER",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:remote_placer"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:remote_placer"
+        }
+      },
+      "object_triggers": []
+    },
+    {
+      "key": "FOCUS_DISLOCATION",
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "alienis": 2,
+        "praecantatio": 1,
+        "permutatio": 1
+      },
+      "display_column": -5,
+      "display_row": -5,
+      "complexity": 2,
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "FOCUS_FLIGHT"
+      ],
+      "hidden_parents": [
+        "INFUSION"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.FOCUS_DISLOCATION.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.FOCUS_DISLOCATION.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "ttresearch.page.FOCUS_DISLOCATION.1",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumictinkerer:dislocation_cost",
+                  "value": "block_entity"
+                },
+                {
+                  "source": "thaumictinkerer:dislocation_cost",
+                  "value": "spawner"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "FOCUS_DISLOCATION",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:focus_dislocation_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:focus_dislocation"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumcraft:server_config",
+          "option": "allow_mirrors"
+        }
+      ]
+    },
+    {
+      "key": "FOCUS_XP_DRAIN",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 1,
+        "auram": 1,
+        "humanus": 1
+      },
+      "display_column": 12,
+      "display_row": 3,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "ROD_ICHORCLOTH"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.FOCUS_XP_DRAIN.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "FOCUS_XP_DRAIN",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:focus_xp_drain_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:focus_xp_drain"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    },
+    {
+      "key": "FOCUS_RECALL",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "iter": 2,
+        "alienis": 1,
+        "volatus": 1,
+        "praecantatio": 1
+      },
+      "display_column": 20,
+      "display_row": 8,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "WARP_GATE"
+      ],
+      "hidden_parents": [
+        "ROD_ICHORCLOTH"
+      ],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.FOCUS_RECALL.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "FOCUS_RECALL",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:focus_celestial_recall_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:focus_celestial_recall"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        },
+        {
+          "type": "thaumcraft:server_config",
+          "option": "allow_mirrors"
+        }
+      ]
+    },
+    {
+      "key": "FOCUS_SHADOWBEAM",
+      "labels": [
+        "thaumictinkerer:kami"
+      ],
+      "category": "TT_CATEGORY",
+      "aspects": {
+        "tenebrae": 2,
+        "praecantatio": 1,
+        "alienis": 1,
+        "vitium": 1
+      },
+      "display_column": 14,
+      "display_row": 4,
+      "complexity": 5,
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "ROD_ICHORCLOTH"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "ttresearch.page.FOCUS_SHADOWBEAM.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "FOCUS_SHADOWBEAM",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumictinkerer:focus_shadowbeam_infusion"
+          ]
+        }
+      ],
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumictinkerer:focus_shadowbeam"
+        }
+      },
+      "object_triggers": [],
+      "forge:conditions": [
+        {
+          "type": "thaumictinkerer:config",
+          "option": "kami"
+        }
+      ]
+    }
+  ]
+}

@@ -16,9 +16,10 @@ LIBRARY = ROOT / "config/ftbquests/quests"
 GROUP = "4A46A5E1358A80A6"
 
 
-def quest(key, title, icon, xy, desc, deps=(), items=(), check=None, ext=()):
+def quest(key, title, icon, xy, desc, deps=(), items=(), check=None, ext=(), kills=()):
     return dict(key=key, title=title, icon=icon, xy=xy, desc=desc,
-                deps=list(deps), items=list(items), check=check, ext=list(ext))
+                deps=list(deps), items=list(items), check=check, ext=list(ext),
+                kills=list(kills))
 
 
 def dump(value, depth=0):

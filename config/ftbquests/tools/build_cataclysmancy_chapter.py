@@ -37,10 +37,10 @@ IMAGES = [
 Q = [
     q("root", "观测虚渊", "cataclysm:void_core", (0, 0),
       ["灾变遗迹并非死石。它们的核心、眼球与锭块里回荡着扭曲的原初要素。",
-       "用魔导透镜扫描任意灾变掉落，开启《灾变学》研究类别。研究台里的六项研究对应本章各节。",
+       "击败灾变 Boss 才能在魔导手册中解锁《灾变学》研究；扫描掉落只能补要素，不能替代击杀。研究台里的六项研究对应本章各节。",
        "本章只做认知与收容指引，不改动灾变 Boss 与祭坛的原有掉落和召唤条件。"],
       items=["cataclysm:void_core"], ext=[TC_RESEARCH],
-      check="已用魔导透镜扫描过灾变掉落并在魔导手册中看到《灾变学》分类"),
+      check="已击杀灾变 Boss 并在魔导手册中看到《灾变学》分类解锁"),
 
     q("eyes", "裂隙之眼", "cataclysm:void_eye", (4, 0),
       ["虚空、深渊、烈焰、机械、巨兽与诅咒之眼，区别只在于哪一项要素占主导。",
@@ -89,13 +89,15 @@ Q = [
 
     q("bosses", "渊薮之主", "cataclysm:abyssal_egg", (16, -5),
       ["利维坦、先驱、末影守卫与伊格尼斯各有独立掉落。把它们当作研究材料，而不只是装备来源。",
-       "渊卵、潮汐之爪、守卫护手与残骸头骨都已在要素表里登记，扫描后可直接进研究台。"],
+       "渊卵、潮汐之爪、守卫护手与残骸头骨都已在要素表里登记，扫描后可直接进研究台。",
+       "击杀这四名 Boss 是解锁《灾变学》与神秘附属高成本研究的前置条件。"],
       deps=["lens"], items=["cataclysm:abyssal_egg", "cataclysm:tidal_claws", "cataclysm:gauntlet_of_guard"],
-      check="已扫描至少一件 Boss 掉落并核对要素"),
+      kills=["cataclysm:the_watcher", "cataclysm:the_leviathan", "cataclysm:ignis", "cataclysm:ender_golem"],
+      check="已击杀四名灾变 Boss 并扫描其掉落核对要素"),
 
     q("mastery", "灾变学大成", "cataclysm:void_core", (20, -2.5),
       ["观测、理解、收容、反制——四个动词走完一遍，灾变的力量才算被真正读懂。",
-       "本章与《秽玄天工》《GT 核工业》并列，不设立跨章硬锁；任务勾选只记录操作检查。",
+       "本章的击杀任务对应魔导手册的研究解锁门槛，不改动其他章节的跨章前置。",
        "收容是持续状态，不是一次性成就。长期接触虚空材料请保持净化与扭曲监测。"],
       deps=["altars", "bosses"], items=["cataclysm:void_core"],
       check="已通读六项灾变学研究并完成本章全部操作检查"),
@@ -112,6 +114,8 @@ def allocate(spec):
     for item in spec["quests"]:
         keys.add("quest/" + item["key"])
         keys.update("task/" + item["key"] + "/item/" + i for i in item["items"])
+        keys.update("task/" + item["key"] + "/kill/" + str(i)
+                    for i in range(len(item.get("kills", ()))))
         if item["check"]:
             keys.add("task/" + item["key"] + "/check")
     ids = {k: v for k, v in old.get("ids", {}).items() if k in keys}
@@ -151,6 +155,9 @@ def build(spec, ids):
         tasks = [dict(id=ids["task/" + item["key"] + "/item/" + i], type="item", item=i,
                       count=1, consume_items=False, match_nbt=False, only_from_crafting=False)
                  for i in item["items"]]
+        for i, boss in enumerate(item.get("kills", ())):
+            tasks.append(dict(id=ids["task/" + item["key"] + "/kill/" + str(i)],
+                              type="ftbquests:kill", entity=boss, value=1))
         if item["check"]:
             tasks.append(dict(id=ids["task/" + item["key"] + "/check"], title=item["check"], type="checkmark"))
         if not tasks:

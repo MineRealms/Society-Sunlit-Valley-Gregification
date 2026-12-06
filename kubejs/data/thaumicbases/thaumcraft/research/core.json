@@ -1,0 +1,721 @@
+{
+  "categories": [
+    {
+      "key": "thaumicbases:THAUMICBASES",
+      "icon": "thaumicbases:textures/thaumonomicon/bases.png",
+      "background": "thaumicbases:textures/thaumonomicon/background.png"
+    }
+  ],
+  "entries": [
+    {
+      "key": "thaumicbases:TB.TaintMinor",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "vitium": 32,
+        "cognitio": 16,
+        "alienis": 16
+      },
+      "display_column": 14,
+      "display_row": 3,
+      "complexity": 4,
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumicbases:textures/thaumonomicon/taint_minor.png"
+      },
+      "flags": [
+        "LOST"
+      ],
+      "parents": [],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 4,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.minorTaint.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.EntityDec",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "cognitio": 8,
+        "mortuus": 8,
+        "spiritus": 8
+      },
+      "display_column": 7,
+      "display_row": -19,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumicbases:entity_deconstructor"
+        }
+      },
+      "flags": [
+        "SECONDARY",
+        "CONCEALED"
+      ],
+      "parents": [
+        "thaumicbases:TB.INFUSION"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 2,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.eDec.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:entity_deconstructor"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.EntityDecAdv",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "cognitio": 8,
+        "mortuus": 8
+      },
+      "display_column": 9,
+      "display_row": -19,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumicbases:air_crystal_block"
+        }
+      },
+      "flags": [
+        "SECONDARY",
+        "CONCEALED"
+      ],
+      "parents": [
+        "thaumicbases:TB.EntityDec"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.eDeca.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tb.rec.eDeca.page.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.THAUMIUM",
+      "silent": true,
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "metallum": 3,
+        "praecantatio": 3
+      },
+      "display_column": 7,
+      "display_row": 1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumcraft:thaumium_ingot"
+        }
+      },
+      "flags": [
+        "HIDDEN",
+        "CONCEALED"
+      ],
+      "parents": [
+        "CRUCIBLE"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.THAUMIUM.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "CRUCIBLE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumcraft:crucible/thaumcraft/thaumium_ingot"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumcraft:crafting/thaumcraft/thaumium_axe"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumcraft:crafting/thaumcraft/thaumium_sword"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumcraft:crafting/thaumcraft/thaumium_pickaxe"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumcraft:crafting/thaumcraft/thaumium_shovel"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumcraft:crafting/thaumcraft/thaumium_hoe"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumcraft:crafting/thaumcraft/thaumium_helmet"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumcraft:crafting/thaumcraft/thaumium_chestplate"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumcraft:crafting/thaumcraft/thaumium_leggings"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumcraft:crafting/thaumcraft/thaumium_boots"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.VOIDMETAL",
+      "silent": true,
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "metallum": 3,
+        "alienis": 3,
+        "tenebrae": 3,
+        "vacuos": 5
+      },
+      "display_column": 13,
+      "display_row": 1,
+      "complexity": 2,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumcraft:void_ingot"
+        }
+      },
+      "flags": [
+        "HIDDEN",
+        "CONCEALED"
+      ],
+      "parents": [
+        "THAUMIUM",
+        "ELDRITCHMINOR"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.VOIDMETAL.creation",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "CRUCIBLE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumcraft:crucible/thaumcraft/void_ingot"
+          ]
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.VOIDMETAL.properties",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumcraft:crafting/thaumcraft/void_axe"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumcraft:crafting/thaumcraft/void_sword"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumcraft:crafting/thaumcraft/void_pickaxe"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumcraft:crafting/thaumcraft/void_shovel"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumcraft:crafting/thaumcraft/void_hoe"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumcraft:crafting/thaumcraft/void_helmet"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumcraft:crafting/thaumcraft/void_chestplate"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumcraft:crafting/thaumcraft/void_leggings"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumcraft:crafting/thaumcraft/void_boots"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:void_flint_and_steel"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:void_shears"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:void_metal_block"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:void_ingots_from_block"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.ThaumicAnvil",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "metallum": 4,
+        "fabrico": 3
+      },
+      "display_column": 9,
+      "display_row": 4,
+      "complexity": 2,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumicbases:thaumium_anvil"
+        }
+      },
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "thaumicbases:TB.THAUMIUM"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.thaumicAnvil.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "tb.rec.thaumicAnvil.page.0",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumicbases:block_rule",
+                  "value": "thaumicbases:thaumium_anvil#thaumium_anvil.level_limit_exclusive",
+                  "offset": -1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:thaumium_anvil"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.VoidAnvil",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "metallum": 4,
+        "fabrico": 3,
+        "instrumentum": 4,
+        "alienis": 4
+      },
+      "display_column": 12,
+      "display_row": 4,
+      "complexity": 2,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumicbases:void_anvil"
+        }
+      },
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "thaumicbases:TB.VOIDMETAL",
+        "thaumicbases:TB.ThaumicAnvil"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 2,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.voidAnvil.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "tb.rec.voidAnvil.page.0",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumicbases:block_rule",
+                  "value": "thaumicbases:void_anvil#void_anvil.level_cost"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "TEXT",
+          "value": "tb.rec.voidAnvil.page.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:void_anvil"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.Overchanter",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "aer": 8,
+        "ignis": 8,
+        "aqua": 8,
+        "terra": 8,
+        "ordo": 8,
+        "perditio": 8,
+        "cognitio": 8,
+        "praecantatio": 8
+      },
+      "display_column": 6,
+      "display_row": -20,
+      "complexity": 3,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumicbases:overchanter"
+        }
+      },
+      "flags": [
+        "CONCEALED",
+        "HIDDEN"
+      ],
+      "parents": [
+        "thaumicbases:TB.INFUSION"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.overchanter.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tb.rec.overchanter.page.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "tb.rec.overchanter.page.1",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumicbases:block_rule",
+                  "value": "thaumicbases:overchanter#overchanter.essentia_cost"
+                },
+                {
+                  "source": "thaumicbases:block_rule",
+                  "value": "thaumicbases:overchanter#overchanter.level_cost"
+                },
+                {
+                  "source": "thaumicbases:block_rule",
+                  "value": "thaumicbases:overchanter#overchanter.player_horizontal_range"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "TEXT",
+          "value": "tb.rec.overchanter.page.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "tb.rec.overchanter.page.2",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumicbases:block_rule",
+                  "value": "thaumicbases:overchanter#overchanter.essentia_range"
+                },
+                {
+                  "source": "thaumicbases:block_rule",
+                  "value": "thaumicbases:overchanter#overchanter.level_cost"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:overchanter"
+          ]
+        }
+      ]
+    }
+  ]
+}

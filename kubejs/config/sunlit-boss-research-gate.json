@@ -1,0 +1,98 @@
+{
+  "enabled": true,
+  "bosses": {
+    "watcher": "cataclysm:the_watcher",
+    "leviathan": "cataclysm:the_leviathan",
+    "ignis": "cataclysm:ignis",
+    "golem": "cataclysm:ender_golem"
+  },
+  "gates": {
+    "CATACLYSM_ROOT": "watcher",
+    "CATACLYSM_OBSERVE": "watcher",
+    "CATACLYSM_CONTAIN": "watcher",
+    "CATACLYSM_WARP": "watcher",
+    "CATACLYSM_CRUCIBLE": "watcher",
+    "CATACLYSM_INFUSION": "watcher",
+    "isorropia:planarKeystone": "leviathan",
+    "isorropia:etherealshard": "leviathan",
+    "isorropia:planarKeystoneGt": "ignis",
+    "isorropia:cloneself": "watcher",
+    "thaumicbases:TB.Revolver.Primal": "ignis",
+    "thaumicbases:TB.HerobrinesScythe": "watcher",
+    "thaumicbases:TB.ROD_primal_staff": "watcher",
+    "thaumicbases:TB.Overchanter": "watcher",
+    "thaumicbases:TB.Bracelet.Primal": "golem",
+    "technom:ADVDECONTABLE": "ignis",
+    "technom:TESLACOIL": "ignis",
+    "technom:ROD_electric": "ignis",
+    "technom:ESSENTIAFUSOR": "golem",
+    "technom:NODEFABRICATOR": "golem",
+    "technom:TECHNOTURGESCEPTER": "golem",
+    "technom:ELDRITCHCONSUMER": "watcher",
+    "technom:FUSIONFOCUS": "leviathan",
+    "technom:BIOMEMORPHER": "leviathan",
+    "ICHOR": "watcher",
+    "ICHORCLOTH_ARMOR": "watcher",
+    "SUMMON": "watcher",
+    "CAP_ICHOR": "ignis",
+    "ICHOR_TOOLS": "ignis",
+    "TAR_MITHMINITE_JAR": "golem"
+  },
+  "sources": [
+    {
+      "jar": "",
+      "path": "data/society/thaumcraft/research/cataclysm.json",
+      "removeAutoUnlock": ["CATACLYSM_ROOT"]
+    },
+    {
+      "jar": "(72+)神秘视界 ThaumicHorizons-1.20.1-1.0.14-alpha.jar",
+      "path": "data/isorropia/thaumcraft/research/isorropia.json",
+      "removeAutoUnlock": []
+    },
+    {
+      "jar": "thaumic-bases-forge-1.3.1710.4-1.20.1-port.0.1.0-20767.jar",
+      "path": "data/thaumicbases/thaumcraft/research/thaumonomicon.json",
+      "removeAutoUnlock": []
+    },
+    {
+      "jar": "thaumic-bases-forge-1.3.1710.4-1.20.1-port.0.1.0-20767.jar",
+      "path": "data/thaumicbases/thaumcraft/research/revolver.json",
+      "removeAutoUnlock": []
+    },
+    {
+      "jar": "thaumic-bases-forge-1.3.1710.4-1.20.1-port.0.1.0-20767.jar",
+      "path": "data/thaumicbases/thaumcraft/research/core.json",
+      "removeAutoUnlock": []
+    },
+    {
+      "jar": "(72+)量子魔法 Technomancy-1.20.1-0.1.0-dev.jar",
+      "path": "data/technom/thaumcraft/research/s2_machines.json",
+      "removeAutoUnlock": []
+    },
+    {
+      "jar": "(72+)量子魔法 Technomancy-1.20.1-0.1.0-dev.jar",
+      "path": "data/technom/thaumcraft/research/coils.json",
+      "removeAutoUnlock": []
+    },
+    {
+      "jar": "(72+)量子魔法 Technomancy-1.20.1-0.1.0-dev.jar",
+      "path": "data/technom/thaumcraft/research/nodes_wands.json",
+      "removeAutoUnlock": []
+    },
+    {
+      "jar": "(72+)量子魔法 Technomancy-1.20.1-0.1.0-dev.jar",
+      "path": "data/technom/thaumcraft/research/s4_deep_tc.json",
+      "removeAutoUnlock": []
+    },
+    {
+      "jar": "thaumic-tinkerer-forge-2.5-1.20.1-port.0.1.0-20772.jar",
+      "path": "data/thaumictinkerer/thaumcraft/research/thaumic_tinkerer.json",
+      "removeAutoUnlock": []
+    },
+    {
+      "jar": "(72+)神秘领域 Thaumic Additions-1.20.1-0.1.4.jar",
+      "path": "data/thaumadds/thaumcraft/research/default.json",
+      "removeAutoUnlock": []
+    }
+  ]
+}

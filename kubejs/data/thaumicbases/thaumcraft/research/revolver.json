@@ -1,0 +1,1058 @@
+{
+  "categories": [],
+  "entries": [
+    {
+      "key": "thaumicbases:TB.Revolver",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "telum": 5,
+        "ignis": 5,
+        "vacuos": 4,
+        "instrumentum": 2,
+        "potentia": 2
+      },
+      "display_column": -6,
+      "display_row": -21,
+      "complexity": 4,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumicbases:revolver"
+        }
+      },
+      "flags": [
+        "CONCEALED"
+      ],
+      "parents": [
+        "thaumicbases:TB.INFUSION"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.revolver.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tb.rec.revolver.page.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tb.rec.revolver.page.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:revolver"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.Revolver.Accuracy",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "ordo": 8,
+        "machina": 8,
+        "sensus": 4
+      },
+      "display_column": -9,
+      "display_row": -19,
+      "complexity": 0,
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumicbases:textures/thaumonomicon/revolver/accuracy.png"
+      },
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "thaumicbases:TB.Revolver"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.revolver.acc.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "tb.rec.revolver.acc.page.0",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumicbases:revolver_max_level",
+                  "value": "thaumicbases:accuracy"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:revolver_accuracy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.Revolver.Atropods",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "mortuus": 8,
+        "bestia": 8,
+        "pannus": 4
+      },
+      "display_column": -9,
+      "display_row": -20,
+      "complexity": 0,
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumicbases:textures/thaumonomicon/revolver/bane_of_atropods.png"
+      },
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "thaumicbases:TB.Revolver"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.revolver.atr.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "tb.rec.revolver.atr.page.0",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumicbases:revolver_max_level",
+                  "value": "thaumicbases:arthropod_bane"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:revolver_arthropod_bane"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.Revolver.EldritchBane",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "mortuus": 8,
+        "alienis": 4
+      },
+      "display_column": -10,
+      "display_row": -20,
+      "complexity": 0,
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumicbases:textures/thaumonomicon/revolver/bane_of_eldritch.png"
+      },
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "thaumicbases:TB.Revolver"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.revolver.elb.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "tb.rec.revolver.elb.page.0",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumicbases:revolver_max_level",
+                  "value": "thaumicbases:eldritch_bane"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:revolver_eldritch_bane"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.Revolver.Dueling",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "mortuus": 8,
+        "humanus": 8
+      },
+      "display_column": -9,
+      "display_row": -21,
+      "complexity": 0,
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumicbases:textures/thaumonomicon/revolver/dueling.png"
+      },
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "thaumicbases:TB.Revolver"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.revolver.duel.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "tb.rec.revolver.duel.page.0",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumicbases:revolver_max_level",
+                  "value": "thaumicbases:dueling"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:revolver_dueling"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.Revolver.Efficiency",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "ordo": 8,
+        "permutatio": 8
+      },
+      "display_column": -9,
+      "display_row": -22,
+      "complexity": 0,
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumicbases:textures/thaumonomicon/revolver/efficiency.png"
+      },
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "thaumicbases:TB.Revolver"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.revolver.eff.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "tb.rec.revolver.eff.page.0",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumicbases:revolver_max_level",
+                  "value": "thaumicbases:efficiency"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:revolver_efficiency"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.Revolver.Eldritch",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "alienis": 8,
+        "vacuos": 8
+      },
+      "display_column": -10,
+      "display_row": -22,
+      "complexity": 0,
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumicbases:textures/thaumonomicon/revolver/eldritch.png"
+      },
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "thaumicbases:TB.Revolver"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 2,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.revolver.eld.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "tb.rec.revolver.eld.page.0",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumicbases:revolver_max_level",
+                  "value": "thaumicbases:eldritch"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:revolver_eldritch"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.Revolver.Heavy",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "telum": 8,
+        "metallum": 8
+      },
+      "display_column": -9,
+      "display_row": -23,
+      "complexity": 0,
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumicbases:textures/thaumonomicon/revolver/heavy.png"
+      },
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "thaumicbases:TB.Revolver"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.revolver.hev.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "tb.rec.revolver.hev.page.0",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumicbases:revolver_max_level",
+                  "value": "thaumicbases:heavy"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:revolver_heavy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.Revolver.Knowledge",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "cognitio": 8,
+        "praecantatio": 8
+      },
+      "display_column": -8,
+      "display_row": -24,
+      "complexity": 0,
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumicbases:textures/thaumonomicon/revolver/knowledge.png"
+      },
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "thaumicbases:TB.Revolver"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.revolver.kno.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "tb.rec.revolver.kno.page.0",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumicbases:revolver_max_level",
+                  "value": "thaumicbases:knowledge"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:revolver_knowledge"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.Revolver.Piercing",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "telum": 8,
+        "aer": 8
+      },
+      "display_column": -7,
+      "display_row": -25,
+      "complexity": 0,
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumicbases:textures/thaumonomicon/revolver/piercing.png"
+      },
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "thaumicbases:TB.Revolver"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.revolver.pir.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "tb.rec.revolver.pir.page.0",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumicbases:revolver_max_level",
+                  "value": "thaumicbases:piercing"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:revolver_piercing"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.Revolver.Power",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "telum": 8,
+        "machina": 8
+      },
+      "display_column": -7,
+      "display_row": -24,
+      "complexity": 0,
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumicbases:textures/thaumonomicon/revolver/power.png"
+      },
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "thaumicbases:TB.Revolver"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.revolver.pow.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "tb.rec.revolver.pow.page.0",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumicbases:revolver_max_level",
+                  "value": "thaumicbases:power"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:revolver_power"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.Revolver.Primal",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "telum": 8,
+        "auram": 8,
+        "aer": 16,
+        "ignis": 16,
+        "aqua": 16,
+        "terra": 16,
+        "ordo": 16,
+        "perditio": 16
+      },
+      "display_column": -10,
+      "display_row": -25,
+      "complexity": 0,
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumicbases:textures/thaumonomicon/revolver/primal.png"
+      },
+      "flags": [
+        "CONCEALED",
+        "SECONDARY",
+        "SPECIAL",
+        "HIDDEN"
+      ],
+      "parents": [
+        "thaumicbases:TB.Revolver"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 4,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.revolver.primal.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "tb.rec.revolver.primal.page.0",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumicbases:revolver_max_level",
+                  "value": "thaumicbases:primal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:revolver_primal"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.Revolver.Silver",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "mortuus": 8,
+        "exanimis": 8
+      },
+      "display_column": -6,
+      "display_row": -24,
+      "complexity": 0,
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumicbases:textures/thaumonomicon/revolver/silver.png"
+      },
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "thaumicbases:TB.Revolver"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.revolver.sil.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "tb.rec.revolver.sil.page.0",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumicbases:revolver_max_level",
+                  "value": "thaumicbases:silver"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:revolver_silver"
+          ]
+        }
+      ],
+      "forge:conditions": [
+        {
+          "type": "forge:not",
+          "value": {
+            "type": "forge:tag_empty",
+            "tag": "forge:ingots/silver"
+          }
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.Revolver.Silver",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "mortuus": 8,
+        "exanimis": 8
+      },
+      "display_column": -6,
+      "display_row": -24,
+      "complexity": 0,
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumicbases:textures/thaumonomicon/revolver/silver.png"
+      },
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "thaumicbases:TB.Revolver"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.revolver.sil.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "tb.rec.revolver.sil.page.0",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumicbases:revolver_max_level",
+                  "value": "thaumicbases:silver"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:revolver_silver_fallback"
+          ]
+        }
+      ],
+      "forge:conditions": [
+        {
+          "type": "forge:tag_empty",
+          "tag": "forge:ingots/silver"
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.Revolver.Speed",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "motus": 8,
+        "aer": 8
+      },
+      "display_column": -5,
+      "display_row": -24,
+      "complexity": 0,
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumicbases:textures/thaumonomicon/revolver/speed.png"
+      },
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "thaumicbases:TB.Revolver"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.revolver.spe.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "tb.rec.revolver.spe.page.0",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumicbases:revolver_max_level",
+                  "value": "thaumicbases:speed"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:revolver_speed"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.Revolver.Tainted",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "vitium": 8,
+        "praecantatio": 8
+      },
+      "display_column": -4,
+      "display_row": -24,
+      "complexity": 0,
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumicbases:textures/thaumonomicon/revolver/tainted.png"
+      },
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "thaumicbases:TB.Revolver"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 3,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.revolver.tai.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "tb.rec.revolver.tai.page.0",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumicbases:revolver_max_level",
+                  "value": "thaumicbases:tainted"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:revolver_tainted"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "thaumicbases:TB.Revolver.Void",
+      "category": "thaumicbases:THAUMICBASES",
+      "aspects": {
+        "vacuos": 8,
+        "metallum": 8
+      },
+      "display_column": -5,
+      "display_row": -25,
+      "complexity": 0,
+      "icon": {
+        "type": "TEXTURE",
+        "texture": "thaumicbases:textures/thaumonomicon/revolver/void.png"
+      },
+      "flags": [
+        "CONCEALED",
+        "SECONDARY"
+      ],
+      "parents": [
+        "thaumicbases:TB.Revolver"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 2,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tb.rec.revolver.void.page.0",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": [],
+          "text": [
+            {
+              "key": "tb.rec.revolver.void.page.0",
+              "join": "NONE",
+              "arguments": [
+                {
+                  "source": "thaumicbases:revolver_max_level",
+                  "value": "thaumicbases:void"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumicbases:revolver_void"
+          ]
+        }
+      ]
+    }
+  ]
+}

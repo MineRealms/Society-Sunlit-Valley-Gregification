@@ -21,6 +21,10 @@
     "task/bosses/item/cataclysm:abyssal_egg": "28AFE95C96BC3644",
     "task/bosses/item/cataclysm:gauntlet_of_guard": "4D782B5C15892461",
     "task/bosses/item/cataclysm:tidal_claws": "04F1B910E5A5225F",
+    "task/bosses/kill/0": "2AC937856F55D098",
+    "task/bosses/kill/1": "31DEAC59D99E6D11",
+    "task/bosses/kill/2": "2F526C16A7B7EB9C",
+    "task/bosses/kill/3": "4A5F94DE9E0222B1",
     "task/contain/check": "7C63D3D776924848",
     "task/contain/item/cataclysm:chain_of_soul_binding": "27669AE6CCFE8CCB",
     "task/contain/item/cataclysm:remnant_skull": "78B8CF56D6FD09FC",
@@ -47,7 +51,7 @@
     "task/warp/item/cataclysm:void_core": "5041526A0E1AD6BE"
   },
   "order_index": 21,
-  "output_sha256": "747c556a1913269a231096f58e6c8e5dd86e1d53fe64123df2b4c8d8da35688f",
+  "output_sha256": "81e94fd1e54825585098df5b23dc21ef9c122094e428f852c9519e488dbe3fa9",
   "salt": "society-cataclysmancy-v1",
   "schema": 1
 }

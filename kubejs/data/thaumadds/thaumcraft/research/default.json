@@ -1,0 +1,3950 @@
+{
+  "categories": [
+    {
+      "key": "THAUMADDITIONS",
+      "icon": "thaumadds:textures/gui/thaumonomicon_icon.png",
+      "background": "thaumcraft:textures/gui/gui_researchback.png",
+      "sort_order": 6
+    }
+  ],
+  "entries": [
+    {
+      "key": "TAR_THAUMADDS",
+      "category": "THAUMADDITIONS",
+      "aspects": {},
+      "display_column": 0,
+      "display_row": 0,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:knowledge_tome"
+        }
+      },
+      "flags": [
+        "AUTO_UNLOCK"
+      ],
+      "parents": [],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_THAUMADDS.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_THAUMADDS.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/levitation_device"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:crafting/essentia_sink"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:crafting/thaumic_lectern"
+          ]
+        },
+        {
+          "type": "CRUCIBLE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:crucible/phantom_ink_phial"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_ESSENCE_SALT",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2
+      },
+      "display_column": -2,
+      "display_row": -2,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:salt_essence"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_THAUMADDS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_ESSENCE_SALT.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_ESSENCE_SALT.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_ESSENCE_SALT.3",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ]
+    },
+    {
+      "key": "TAR_CRYSTAL_CRUSHER",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "fabrico": 2,
+        "instrumentum": 2
+      },
+      "display_column": -2,
+      "display_row": -4,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:crystal_crusher"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_ESSENCE_SALT",
+        "TAR_THAUMADDS",
+        "BASICARTIFACE"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_CRYSTAL_CRUSHER.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_CRYSTAL_CRUSHER.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/crystal_crusher"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_AURA_DISPERSER",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "permutatio": 2,
+        "auram": 1
+      },
+      "display_column": 0,
+      "display_row": -2,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:aura_disperser"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "BASICARTIFACE",
+        "TAR_THAUMADDS",
+        "TAR_ESSENCE_SALT"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_AURA_DISPERSER.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_AURA_DISPERSER.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/aura_disperser"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_ESSENTIA_PISTOL",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "aer": 1
+      },
+      "display_column": 0,
+      "display_row": -4,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:essentia_pistol"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_AURA_DISPERSER"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_ESSENTIA_PISTOL.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_ESSENTIA_PISTOL.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/essentia_pistol"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_SEAL",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "aer": 1,
+        "aqua": 1
+      },
+      "display_column": -4,
+      "display_row": -1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:seal"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_THAUMADDS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_SEAL.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_SEAL.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/seal"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_SEAL_SYMBOLS",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2
+      },
+      "display_column": -4,
+      "display_row": -3,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:seal_symbol"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_SEAL"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_SEAL_SYMBOLS.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_SEAL_SYMBOLS.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ]
+    },
+    {
+      "key": "TAR_SEAL_GLOBE",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "aer": 1,
+        "aqua": 1
+      },
+      "display_column": -4,
+      "display_row": -10,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:seal_globe"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_SEAL_SYMBOLS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_SEAL_GLOBE.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_SEAL_GLOBE.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/seal_globe"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_KNOWLEDGE_TOME",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "aer": 1,
+        "aqua": 1
+      },
+      "display_column": -6,
+      "display_row": -1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:knowledge_tome"
+        }
+      },
+      "flags": [
+        "ROUND"
+      ],
+      "parents": [
+        "TAR_THAUMADDS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_KNOWLEDGE_TOME.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_KNOWLEDGE_TOME.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/knowledge_tome"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_CHESTER",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "victus": 4,
+        "vacuos": 2
+      },
+      "display_column": -8,
+      "display_row": -1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:chester"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_THAUMADDS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_CHESTER.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_CHESTER.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/chester"
+          ]
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/bone_eye"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_VIS_SCRIBING_TOOLS",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "aer": 1,
+        "aqua": 1
+      },
+      "display_column": -10,
+      "display_row": -1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:vis_scribing_tools"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_THAUMADDS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_VIS_SCRIBING_TOOLS.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_VIS_SCRIBING_TOOLS.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/vis_scribing_tools"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_CRYSTAL_WATER",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "vitreus": 1,
+        "permutatio": 1
+      },
+      "display_column": -2,
+      "display_row": 2,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:crystal_block"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_THAUMADDS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_CRYSTAL_WATER.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_CRYSTAL_WATER.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "CRUCIBLE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:crucible/crystal_water"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_ENCHANTED_GOLDEN_APPLE",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "fames": 4,
+        "victus": 2
+      },
+      "display_column": -4,
+      "display_row": 1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:cake"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_THAUMADDS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_ENCHANTED_GOLDEN_APPLE.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_ENCHANTED_GOLDEN_APPLE.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/arcane_cake"
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/enchanted_golden_apple"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_CRYSTAL_BLOCK",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2
+      },
+      "display_column": -6,
+      "display_row": 1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:crystal_block"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_THAUMADDS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_CRYSTAL_BLOCK.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_CRYSTAL_BLOCK.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ]
+    },
+    {
+      "key": "TAR_GROWTH_CHAMBER",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "ordo": 2,
+        "machina": 1
+      },
+      "display_column": -6,
+      "display_row": 3,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:growth_chamber"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_CRYSTAL_BLOCK",
+        "ESSENTIACRYSTAL"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_GROWTH_CHAMBER.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_GROWTH_CHAMBER.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/growth_chamber"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_FRAGNANT_PENDANT",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "ordo": 1,
+        "aer": 1
+      },
+      "display_column": -8,
+      "display_row": 1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:fragnant_pendant"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_THAUMADDS",
+        "BATHSALTS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_FRAGNANT_PENDANT.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_FRAGNANT_PENDANT.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "CRUCIBLE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:crucible/odour_powder"
+          ]
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/fragnant_pendant"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_VIS_SEEDS",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2
+      },
+      "display_column": -10,
+      "display_row": 1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:vis_seeds"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_THAUMADDS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_VIS_SEEDS.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_VIS_SEEDS.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ]
+    },
+    {
+      "key": "TAR_CRYSTAL_BAG",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "vacuos": 5,
+        "aer": 1
+      },
+      "display_column": -12,
+      "display_row": -1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:crystal_bag"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_THAUMADDS",
+        "FOCUSPOUCH",
+        "ESSENTIACRYSTAL"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_CRYSTAL_BAG.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_CRYSTAL_BAG.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/crystal_bag"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_TRAVELLER_BELT",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "motus": 5,
+        "volatus": 5
+      },
+      "display_column": -12,
+      "display_row": 1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:traveller_belt"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_THAUMADDS",
+        "BOOTSTRAVELLER"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_TRAVELLER_BELT.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_TRAVELLER_BELT.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/traveller_belt"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_STRIDING_BELT",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "aer": 5,
+        "motus": 5
+      },
+      "display_column": -12,
+      "display_row": 3,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:striding_belt"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_TRAVELLER_BELT"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_STRIDING_BELT.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_STRIDING_BELT.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/striding_belt"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_METEOR_BELT",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "motus": 5,
+        "volatus": 5
+      },
+      "display_column": -12,
+      "display_row": 5,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:meteor_belt"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_STRIDING_BELT"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_METEOR_BELT.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_METEOR_BELT.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/meteor_belt"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_BRASS_JAR",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2
+      },
+      "display_column": 8,
+      "display_row": 5,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:jar_brass"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "JARVOID"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_BRASS_JAR.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_BRASS_JAR.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/jar_brass"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_THAUMIUM_JAR",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "aqua": 1
+      },
+      "display_column": 8,
+      "display_row": 3,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:jar_thaumium"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_BRASS_JAR"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_THAUMIUM_JAR.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_THAUMIUM_JAR.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/jar_thaumium"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_ELDRITCH_JAR",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "aqua": 1
+      },
+      "display_column": 8,
+      "display_row": 1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:jar_eldritch"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_THAUMIUM_JAR",
+        "ELDRITCHMINOR"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_ELDRITCH_JAR.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_ELDRITCH_JAR.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/jar_eldritch"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_MITHRILLIUM",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "metallum": 3,
+        "vitreus": 3
+      },
+      "display_column": 2,
+      "display_row": -2,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:mithrillium_ingot"
+        }
+      },
+      "flags": [
+        "ROUND"
+      ],
+      "parents": [
+        "TAR_THAUMADDS",
+        "INFUSION",
+        "ELDRITCHMINOR"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHRILLIUM.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHRILLIUM.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:crafting/mithrillium_block"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:crafting/mithrillium_ingot_from_block"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:crafting/mithrillium_ingot_from_nuggets"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:crafting/mithrillium_nugget"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:crafting/mithrillium_plate"
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/blue_bone"
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/mithrillium_ingot"
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/mithrillium_resonator"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_MOB_SUMMONING",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "humanus": 3,
+        "bestia": 2
+      },
+      "display_column": 4,
+      "display_row": -1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:dna_sample"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_MITHRILLIUM",
+        "TAR_TOTEMS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MOB_SUMMONING.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MOB_SUMMONING.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MOB_SUMMONING.3",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/dna_sample"
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/mob_summoner"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_ASPECT_COMBINER",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "permutatio": 3,
+        "perditio": 3
+      },
+      "display_column": 6,
+      "display_row": -1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:aspect_combiner"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "CENTRIFUGE",
+        "TAR_MITHRILLIUM"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_ASPECT_COMBINER.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_ASPECT_COMBINER.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/aspect_combiner"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_MITHRILLIUM_JAR",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "aqua": 1
+      },
+      "display_column": 8,
+      "display_row": -1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:jar_mithrillium"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_ELDRITCH_JAR",
+        "TAR_MITHRILLIUM"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHRILLIUM_JAR.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHRILLIUM_JAR.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/jar_mithrillium"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_MITHRILLIUM_SMELTER",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "ignis": 1,
+        "aqua": 1
+      },
+      "display_column": 10,
+      "display_row": -1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:mithrillium_smelter"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_MITHRILLIUM",
+        "TAR_THAUMADDS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHRILLIUM_SMELTER.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHRILLIUM_SMELTER.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/mithrillium_smelter"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_SHADOW_ENCHANTER",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 5,
+        "praecantatio": 2,
+        "aer": 5
+      },
+      "display_column": 12,
+      "display_row": -1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:shadow_enchanter"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_MITHRILLIUM",
+        "TAR_DISENCHANT_FABRIC"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_SHADOW_ENCHANTER.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_SHADOW_ENCHANTER.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/shadow_enchanter"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_SHADOW_BEAM_STAFF",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "alienis": 5,
+        "aer": 5
+      },
+      "display_column": 14,
+      "display_row": -1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:shadow_beam_staff"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_MITHRILLIUM"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_SHADOW_BEAM_STAFF.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_SHADOW_BEAM_STAFF.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/shadow_beam_staff"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_THE_BEHEADER",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "telum": 5,
+        "exanimis": 5
+      },
+      "display_column": 16,
+      "display_row": -1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:the_beheader"
+        }
+      },
+      "flags": [
+        "ROUND"
+      ],
+      "parents": [
+        "TAR_MITHRILLIUM"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_THE_BEHEADER.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_THE_BEHEADER.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/the_beheader"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_ADAMINITE",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 5,
+        "spiritus": 5
+      },
+      "display_column": 4,
+      "display_row": -4,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:adaminite_ingot"
+        }
+      },
+      "flags": [
+        "ROUND"
+      ],
+      "parents": [
+        "TAR_MITHRILLIUM"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_ADAMINITE.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_ADAMINITE.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:crafting/adaminite_block"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:crafting/adaminite_ingot_from_block"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:crafting/adaminite_ingot_from_nuggets"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:crafting/adaminite_nugget"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:crafting/adaminite_plate"
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/adaminite_ingot"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_AURA_CHARGER",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "potentia": 4,
+        "auram": 2
+      },
+      "display_column": 6,
+      "display_row": -3,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:aura_charger"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_ASPECT_COMBINER",
+        "TAR_ADAMINITE"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_AURA_CHARGER.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_AURA_CHARGER.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/aura_charger"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_ADAMINITE_JAR",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "aqua": 2
+      },
+      "display_column": 8,
+      "display_row": -3,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:jar_adaminite"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_MITHRILLIUM_JAR",
+        "TAR_ADAMINITE"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_ADAMINITE_JAR.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_ADAMINITE_JAR.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_ADAMINITE_JAR.3",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/jar_adaminite"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_ADAMINITE_SMELTER",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "ignis": 1,
+        "aqua": 1
+      },
+      "display_column": 10,
+      "display_row": -3,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:adaminite_smelter"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_ADAMINITE",
+        "TAR_MITHRILLIUM_SMELTER"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_ADAMINITE_SMELTER.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_ADAMINITE_SMELTER.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/adaminite_smelter"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_ADAMINITE_SWORD",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 5,
+        "telum": 5
+      },
+      "display_column": 12,
+      "display_row": -3,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:adaminite_sword"
+        }
+      },
+      "flags": [
+        "ROUND"
+      ],
+      "parents": [
+        "TAR_ADAMINITE",
+        "ELDRITCHMINOR"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_ADAMINITE_SWORD.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_ADAMINITE_SWORD.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/adaminite_sword"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_ADAMINITE_FABRIC",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "aer": 2,
+        "aqua": 2
+      },
+      "display_column": 3,
+      "display_row": -6,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:adaminite_fabric"
+        }
+      },
+      "flags": [
+        "ROUND"
+      ],
+      "parents": [
+        "TAR_ADAMINITE"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_ADAMINITE_FABRIC.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_ADAMINITE_FABRIC.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/adaminite_fabric"
+          ]
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/adaminite_hood"
+          ]
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/adaminite_robe"
+          ]
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/adaminite_belt"
+          ]
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/adaminite_boots"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_MITHMINITE",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 5,
+        "victus": 5
+      },
+      "display_column": 5,
+      "display_row": -6,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:mithminite_ingot"
+        }
+      },
+      "flags": [
+        "ROUND"
+      ],
+      "parents": [
+        "TAR_ADAMINITE"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHMINITE.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHMINITE.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:crafting/mithminite_block"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:crafting/mithminite_ingot_from_block"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:crafting/mithminite_ingot_from_nuggets"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:crafting/mithminite_nugget"
+          ]
+        },
+        {
+          "type": "NORMAL_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:crafting/mithminite_plate"
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/mithminite_ingot"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_MITHMINITE_JAR",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "permutatio": 4,
+        "aqua": 4
+      },
+      "display_column": 8,
+      "display_row": -5,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:jar_mithminite"
+        }
+      },
+      "flags": [
+        "HIDDEN"
+      ],
+      "parents": [
+        "TAR_ADAMINITE_JAR",
+        "TAR_MITHMINITE"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHMINITE_JAR.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHMINITE_JAR.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/mithminite_jar"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_MITHMINITE_SMELTER",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "ignis": 2,
+        "aqua": 1
+      },
+      "display_column": 10,
+      "display_row": -5,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:mithminite_smelter"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_MITHMINITE",
+        "TAR_ADAMINITE_SMELTER"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHMINITE_SMELTER.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHMINITE_SMELTER.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/mithminite_smelter"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_MITHMINITE_SCYTHE",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "telum": 5,
+        "instrumentum": 5
+      },
+      "display_column": 12,
+      "display_row": -5,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:mithminite_scythe"
+        }
+      },
+      "flags": [
+        "ROUND"
+      ],
+      "parents": [
+        "TAR_MITHMINITE"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHMINITE_SCYTHE.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHMINITE_SCYTHE.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/mithminite_scythe"
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/mithminite_blade"
+          ]
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/mithminite_handle"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_MITHMINITE_FABRIC",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "aer": 1,
+        "aqua": 1
+      },
+      "display_column": 4,
+      "display_row": -8,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:mithminite_fabric"
+        }
+      },
+      "flags": [
+        "ROUND"
+      ],
+      "parents": [
+        "TAR_ADAMINITE_FABRIC",
+        "TAR_MITHMINITE"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHMINITE_FABRIC.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHMINITE_FABRIC.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/mithminite_fabric"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_MITHMINITE_HOOD",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 5,
+        "praecantatio": 2,
+        "aqua": 5
+      },
+      "display_column": 1,
+      "display_row": -10,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:mithminite_hood"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_MITHMINITE_FABRIC",
+        "TAR_SEAL_GLOBE",
+        "ARCANELAMP",
+        "WARP",
+        "JARBRAIN"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHMINITE_HOOD.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHMINITE_HOOD.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/mithminite_hood"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_MITHMINITE_ROBE",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "ignis": 5,
+        "victus": 5
+      },
+      "display_column": 3,
+      "display_row": -10,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:mithminite_robe"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_MITHMINITE_FABRIC",
+        "TAR_THAUMADDS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHMINITE_ROBE.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHMINITE_ROBE.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/mithminite_robe"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_MITHMINITE_BELT",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "tutamen": 5,
+        "vitium": 5
+      },
+      "display_column": 5,
+      "display_row": -10,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:mithminite_belt"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_MITHMINITE_FABRIC"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHMINITE_BELT.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHMINITE_BELT.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/mithminite_belt"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_MITHMINITE_BOOTS",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "aer": 5,
+        "tutamen": 5
+      },
+      "display_column": 7,
+      "display_row": -10,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:mithminite_boots"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_MITHMINITE_FABRIC",
+        "BOOTSTRAVELLER"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHMINITE_BOOTS.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_MITHMINITE_BOOTS.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/mithminite_boots"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_CAKE",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "fames": 3,
+        "victus": 2
+      },
+      "display_column": 2,
+      "display_row": 2,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:cake"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_THAUMADDS",
+        "PRIMPEARL"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_CAKE.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_CAKE.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/arcane_cake"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_TOTEMS",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "aer": 1,
+        "ordo": 1
+      },
+      "display_column": 4,
+      "display_row": 1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:dawn_totem"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_THAUMADDS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_TOTEMS.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_TOTEMS.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_TOTEMS.3",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/twilight_totem"
+          ]
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/dawn_totem"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_PURIFLOWER",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "herba": 5,
+        "ordo": 3
+      },
+      "display_column": 4,
+      "display_row": 3,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:puriflower"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_TOTEMS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_PURIFLOWER.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_PURIFLOWER.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/puriflower"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_CRYSTAL_BORE",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "perditio": 3,
+        "terra": 1
+      },
+      "display_column": 6,
+      "display_row": 1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:crystal_bore"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_THAUMADDS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_CRYSTAL_BORE.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_CRYSTAL_BORE.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/crystal_bore"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_FLUX_CONCENTRATOR",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "vitium": 5,
+        "permutatio": 5
+      },
+      "display_column": 10,
+      "display_row": 1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:flux_concentrator"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_THAUMADDS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_FLUX_CONCENTRATOR.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_FLUX_CONCENTRATOR.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/flux_concentrator"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_DISENCHANT_FABRIC",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "terra": 1
+      },
+      "display_column": 12,
+      "display_row": 1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:disenchant_fabric"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_THAUMADDS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_DISENCHANT_FABRIC.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_DISENCHANT_FABRIC.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/disenchant_fabric"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_CRYSTAL_LAMP",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2
+      },
+      "display_column": 14,
+      "display_row": 1,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:crystal_lamp"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_THAUMADDS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_CRYSTAL_LAMP.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_CRYSTAL_LAMP.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "ARCANE_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:arcane/crystal_lamp"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_ELDRITCH",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2
+      },
+      "display_column": 0,
+      "display_row": 8,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:void_seed"
+        }
+      },
+      "flags": [
+        "ROUND"
+      ],
+      "parents": [
+        "TAR_THAUMADDS",
+        "ELDRITCHMINOR"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_name.TAR_ELDRITCH",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ]
+    },
+    {
+      "key": "TAR_VOID_THAUMOMETER",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "alienis": 4
+      },
+      "display_column": 2,
+      "display_row": 7,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:void_thaumometer"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_ELDRITCH"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_VOID_THAUMOMETER.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_VOID_THAUMOMETER.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/void_thaumometer"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_WORMHOLE_MIRROR",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "alienis": 5
+      },
+      "display_column": 2,
+      "display_row": 5,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:wormhole_mirror"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_VOID_THAUMOMETER",
+        "MIRRORHAND"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_WORMHOLE_MIRROR.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_WORMHOLE_MIRROR.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/wormhole_mirror"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_VOID_CROP",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "tenebrae": 5,
+        "aer": 2
+      },
+      "display_column": 2,
+      "display_row": 9,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:void_seed"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_ELDRITCH"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_VOID_CROP.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_VOID_CROP.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/void_crop"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_VOID_ANVIL",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "alienis": 5
+      },
+      "display_column": 4,
+      "display_row": 7,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:void_anvil"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_ELDRITCH"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_VOID_ANVIL.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_VOID_ANVIL.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/void_anvil"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_VOID_ELEMENTAL_PICKAXE",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "metallum": 5,
+        "ignis": 5
+      },
+      "display_column": -2,
+      "display_row": 7,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:void_elemental_pickaxe"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_ELDRITCH",
+        "ELEMENTALPICK"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_VOID_ELEMENTAL_PICKAXE.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_VOID_ELEMENTAL_PICKAXE.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/void_elemental_pickaxe"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_VOID_ELEMENTAL_AXE",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "herba": 5,
+        "aqua": 5
+      },
+      "display_column": -2,
+      "display_row": 9,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:void_elemental_axe"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_ELDRITCH",
+        "ELEMENTALPICK"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_VOID_ELEMENTAL_AXE.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_VOID_ELEMENTAL_AXE.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/void_elemental_axe"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_VOID_ELEMENTAL_SHOVEL",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "terra": 5,
+        "fabrico": 5
+      },
+      "display_column": -4,
+      "display_row": 7,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:void_elemental_shovel"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_ELDRITCH",
+        "ELEMENTALPICK"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_VOID_ELEMENTAL_SHOVEL.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_VOID_ELEMENTAL_SHOVEL.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/void_elemental_shovel"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TAR_VOID_ELEMENTAL_HOE",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2,
+        "victus": 5,
+        "herba": 5
+      },
+      "display_column": -4,
+      "display_row": 9,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:void_elemental_hoe"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_ELDRITCH",
+        "ELEMENTALPICK"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_VOID_ELEMENTAL_HOE.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TAR_VOID_ELEMENTAL_HOE.2",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        },
+        {
+          "type": "INFUSION_CRAFTING",
+          "value": "",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "COMPLETED_SINGLE",
+          "recipe_ids": [
+            "thaumadds:infusion/void_elemental_hoe"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "TARBlueWolf",
+      "category": "THAUMADDITIONS",
+      "aspects": {
+        "cognitio": 2,
+        "praecantatio": 2
+      },
+      "display_column": -6,
+      "display_row": -10,
+      "complexity": 1,
+      "icon": {
+        "type": "STACK",
+        "stack": {
+          "id": "thaumadds:blue_bone"
+        }
+      },
+      "flags": [],
+      "parents": [
+        "TAR_THAUMADDS"
+      ],
+      "hidden_parents": [],
+      "siblings": [],
+      "object_triggers": [],
+      "entity_triggers": [],
+      "aspect_triggers": [],
+      "warp": 0,
+      "pages": [
+        {
+          "type": "TEXT",
+          "value": "tc.research_page.TARBlueWolf.1",
+          "aspects": {},
+          "compound_blueprint": "",
+          "recipe_link_policy": "DISABLED",
+          "recipe_ids": []
+        }
+      ]
+    }
+  ]
+}
