@@ -5,7 +5,9 @@
 // 目标：让灾变 Boss 掉落成为神秘学的可观测、可分解、可再利用的材料。
 //  1) 坩埚：焚天锭 → 炼金煤（火/能量 → 炼金燃料）
 //  2) 坩埚：虚空碎片 → 平衡碎片（异界/虚空 → 原质）
-//  3) 注魔：虚空之眼 + 魔导透镜 → 揭示之护目镜（收容虚空的观测装置）
+//
+// 两条配方都复用 TC 原版 recipe id 原地替换，研究手册不会出现原版+自定义重复。
+// 揭示之护目镜不再由灾变材料合成（基础内容不该用 Boss 材料），保留 TC 原版路线。
 //
 // 事实依据（源码 / JAR 核对，非推测）：
 //  - 坩埚 schema：data/thaumcraft/.../recipes/crucible/*.json
@@ -27,7 +29,7 @@ ServerEvents.recipes((e) => {
     catalyst: { item: "cataclysm:ignitium_ingot" },
     result: { item: "thaumcraft:alumentum", count: 2 },
     aspects: { ignis: 4, potentia: 4, permutatio: 2 },
-  }).id("society:cataclysm/ignitium_to_alumentum");
+  }).id("thaumcraft:crucible/thaumcraft/alumentum");
 
   // ---- 坩埚：虚空碎片 → 平衡碎片 ----
   e.custom({
@@ -36,22 +38,6 @@ ServerEvents.recipes((e) => {
     catalyst: { item: "cataclysm:void_shard" },
     result: { item: "thaumcraft:balanced_shard", count: 2 },
     aspects: { alienis: 4, vacuos: 3, ordo: 2 },
-  }).id("society:cataclysm/void_shard_to_balanced");
+  }).id("thaumcraft:crucible/thaumcraft/balanced_shard/from_air_shard");
 
-  // ---- 注魔：虚空之眼 + 魔导透镜 → 揭示之护目镜
-  //      （研究 CATACLYSM_INFUSION 页面引用此 id）----
-  e.custom({
-    type: "thaumcraft:infusion",
-    research: "CATACLYSM_INFUSION",
-    central: { item: "cataclysm:void_eye" },
-    components: [
-      { item: "thaumcraft:thaumometer" },
-      { item: "cataclysm:ancient_metal_ingot" },
-      { item: "thaumcraft:balanced_shard" },
-      { item: "minecraft:gold_ingot" },
-    ],
-    instability: 4,
-    aspects: { alienis: 24, sensus: 16, praecantatio: 12, vitium: 8 },
-    result: { item: "thaumcraft:goggles_of_revealing" },
-  }).id("society:cataclysm/void_lens");
 });

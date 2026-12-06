@@ -38,28 +38,8 @@ ServerEvents.recipes((e) => {
     aspects: { praecantatio: 4 },
   }).id("tc4:compat/thaumium_from_steel");
 
-  // 坩埚：GT 焦炭粉 → 炼金煤（研究 ALUMENTUM）
-  e.custom({
-    type: "thaumcraft:crucible",
-    research: "ALUMENTUM",
-    catalyst: { item: "gtceu:coke_dust" },
-    result: { item: "thaumcraft:alumentum" },
-    aspects: { potentia: 2, ignis: 2 },
-  }).id("tc4:compat/alumentum_from_coke_dust");
-
-  // 注魔：机械魔法护目镜（Create 精密构件 + GT LV 电路 + 魔导透镜），研究 GOGGLES
-  e.custom({
-    type: "thaumcraft:infusion",
-    research: "GOGGLES",
-    central: { item: "thaumcraft:thaumometer" },
-    components: [
-      { item: "create:precision_mechanism" },
-      { item: "gtceu:basic_electronic_circuit" },
-      { item: "thaumcraft:balanced_shard" },
-      { item: "minecraft:gold_ingot" },
-    ],
-    instability: 2,
-    aspects: { sensus: 16, auram: 8, machina: 16 },
-    result: { item: "thaumcraft:goggles_of_revealing" },
-  }).id("tc4:compat/goggles_magitech");
+  // 炼金煤 / 护目镜的重复配方已移除：
+  //  - alumentum 现在复用 thaumcraft:crucible/thaumcraft/alumentum（tcCataclysm.js 原地替换）
+  //  - goggles_of_revealing 保持 TC 原版 arcane 配方，不再有灾变/机械重复路线
+  // 这样研究手册里每个产物只有一条配方，不再出现原版 + 自定义并存。
 });
