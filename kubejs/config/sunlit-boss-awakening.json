@@ -64,6 +64,115 @@
         {"item": "cataclysm:ancient_metal_block", "count": 1},
         {"item": "cataclysm:lava_power_cell", "count": 4}
       ]
+    },
+
+    "thaumictinkerer:ichor_infusion": {
+      "central": "minecraft:nether_star",
+      "output": "thaumictinkerer:ichor",
+      "additions": [
+        {"item": "cataclysm:void_core", "count": 1},
+        {"item": "cataclysm:ignitium_ingot", "count": 4},
+        {"item": "cataclysm:infernal_forge", "count": 1}
+      ]
+    },
+    "thaumictinkerer:ichorcloth_wand_rod_infusion": {
+      "central": "thaumcraft:silverwood_wand_rod",
+      "output": "thaumictinkerer:ichorcloth_wand_rod",
+      "additions": [
+        {"item": "cataclysm:cursium_ingot", "count": 2},
+        {"item": "cataclysm:void_shard", "count": 2}
+      ]
+    },
+    "thaumictinkerer:black_hole_ring_infusion": {
+      "central": "thaumcraft:focus_portable_hole",
+      "output": "thaumictinkerer:black_hole_ring",
+      "additions": [
+        {"item": "cataclysm:void_core", "count": 1},
+        {"item": "cataclysm:abyssal_egg", "count": 1},
+        {"item": "cataclysm:void_eye", "count": 2}
+      ]
+    },
+    "thaumictinkerer:worldshapers_looking_glass_infusion": {
+      "central": "thaumictinkerer:black_hole_ring",
+      "output": "thaumictinkerer:worldshapers_looking_glass",
+      "additions": [
+        {"item": "cataclysm:void_core", "count": 2},
+        {"item": "cataclysm:gauntlet_of_guard", "count": 1}
+      ]
+    },
+    "thaumictinkerer:celestial_gateway_infusion": {
+      "central": "thaumcraft:paving_stone_travel",
+      "output": "thaumictinkerer:celestial_gateway",
+      "additions": [
+        {"item": "cataclysm:ancient_metal_block", "count": 2},
+        {"item": "cataclysm:void_crystal", "count": 1}
+      ]
+    },
+    "thaumictinkerer:focus_celestial_recall_infusion": {
+      "central": "thaumictinkerer:celestial_pearl",
+      "output": "thaumictinkerer:focus_celestial_recall",
+      "additions": [
+        {"item": "cataclysm:abyssal_egg", "count": 1},
+        {"item": "cataclysm:cursium_ingot", "count": 2}
+      ]
+    },
+    "isorropia:infusion/keystone": {
+      "central": "minecraft:diamond",
+      "output": "isorropia:keystone",
+      "additions": [
+        {"item": "cataclysm:void_core", "count": 1},
+        {"item": "cataclysm:abyssal_egg", "count": 1},
+        {"item": "cataclysm:ancient_metal_block", "count": 1}
+      ]
+    },
+    "isorropia:infusion/keystone_gtceu": {
+      "central": "minecraft:ender_eye",
+      "output": "isorropia:keystone",
+      "additions": [
+        {"item": "cataclysm:void_core", "count": 1},
+        {"item": "cataclysm:abyssal_egg", "count": 1},
+        {"item": "cataclysm:ancient_metal_block", "count": 1}
+      ]
+    },
+    "isorropia:infusion/recombinator": {
+      "central": "thaumcraft:primordial_pearl",
+      "output": "isorropia:recombinator",
+      "additions": [
+        {"item": "cataclysm:void_core", "count": 1},
+        {"item": "cataclysm:witherite_ingot", "count": 3}
+      ]
+    },
+    "isorropia:infusion/soul_beacon": {
+      "central": "thaumcraft:primordial_pearl",
+      "output": "isorropia:soul_beacon",
+      "additions": [
+        {"item": "cataclysm:abyssal_egg", "count": 1},
+        {"item": "cataclysm:remnant_skull", "count": 2}
+      ]
+    },
+    "technom:infusion/node_fabricator": {
+      "central": "technom:node_dynamo",
+      "output": "technom:node_fabricator",
+      "additions": [
+        {"item": "cataclysm:ancient_metal_block", "count": 2},
+        {"item": "cataclysm:void_shard", "count": 4}
+      ]
+    },
+    "technom:infusion/essentia_fusor": {
+      "central": "thaumcraft:essentia_valve",
+      "output": "technom:essentia_fusor",
+      "additions": [
+        {"item": "cataclysm:ignitium_ingot", "count": 3},
+        {"item": "cataclysm:void_crystal", "count": 1}
+      ]
+    },
+    "technom:infusion/eldritch_consumer": {
+      "central": "thaumcraft:essentia_reservoir",
+      "output": "technom:eldritch_consumer",
+      "additions": [
+        {"item": "cataclysm:cursium_ingot", "count": 4},
+        {"item": "cataclysm:void_eye", "count": 1}
+      ]
     }
   }
 }
