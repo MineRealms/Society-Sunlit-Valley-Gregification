@@ -1,0 +1,2 @@
+# Server-side protection against runaway Golem Overhaul slime-golem spawning.
+blockSlimeGolemSpawns = true
