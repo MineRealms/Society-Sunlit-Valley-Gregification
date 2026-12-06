@@ -13,16 +13,7 @@
       "central": "thaumictinkerer:ichorcloth_robe",
       "output": "thaumictinkerer:awakened_ichorcloth_robe",
       "additions": [
-        {"item": "cataclysm:sandstorm_in_a_bottle", "count": 1},
         {"item": "cataclysm:witherite_ingot", "count": 2}
-      ]
-    },
-    "thaumictinkerer:awakened_ichorcloth_leggings_infusion": {
-      "central": "thaumictinkerer:ichorcloth_leggings",
-      "output": "thaumictinkerer:awakened_ichorcloth_leggings",
-      "additions": [
-        {"item": "cataclysm:ignitium_ingot", "count": 2},
-        {"item": "cataclysm:monstrous_horn", "count": 1}
       ]
     },
     "thaumictinkerer:awakened_ichorcloth_boots_infusion": {
@@ -53,7 +44,6 @@
       "central": "thaumictinkerer:ichorium_axe",
       "output": "thaumictinkerer:awakened_ichorium_axe",
       "additions": [
-        {"item": "cataclysm:monstrous_horn", "count": 1},
         {"item": "cataclysm:cursium_ingot", "count": 1}
       ]
     },
@@ -61,8 +51,7 @@
       "central": "thaumictinkerer:ichorium_shovel",
       "output": "thaumictinkerer:awakened_ichorium_shovel",
       "additions": [
-        {"item": "cataclysm:ancient_metal_block", "count": 1},
-        {"item": "cataclysm:lava_power_cell", "count": 4}
+        {"item": "cataclysm:ancient_metal_block", "count": 1}
       ]
     },
 
